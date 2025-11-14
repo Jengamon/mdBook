@@ -138,7 +138,7 @@ fn get_book_dir(args: &ArgMatches) -> PathBuf {
 
 fn open<P: AsRef<OsStr>>(path: P) {
     info!("Opening web browser");
-    if let Err(e) = opener::open(path) {
+    if let Err(e) = opener::open_browser(path) {
         error!("Error opening web browser: {}", e);
     }
 }
